@@ -240,6 +240,10 @@ They also [publish assets on the Unity Asset Store](https://af.unity.com/ot/eO1A
     </div>
 </div>
 
+### Honorable Mentions
+
+[_David Stenfors_](https://www.youtube.com/@DavidStenfors) has a [playlist](https://www.youtube.com/playlist?list=PLn8ROcXT8fZgjdv4w6FczF8ziXkavUxdu) that teaches you how to rig and animate first-person hands in Blender, for those interested in first-person shooters.
+
 ## Video Game Artificial Intelligence (AI)
 
 ### Holistic3D

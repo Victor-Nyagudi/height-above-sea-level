@@ -49,18 +49,21 @@ The community is active and participates in the annual Septembit Challenge, wher
     </div>
 </div>
 
-### Blender Guru
+### Grant Abbitt
 
 <figure class="align-center">
-  <img src="{{ '/assets/images/best_youtube_channels_article/blender_g_youtube_channel_img.jpg' | absolute_url }}" alt="Blender Guru YouTube channel">
-  <figcaption><em>Blender Guru</em> YouTube channel</figcaption>
+  <img src="{{ '/assets/images/best_youtube_channels_article/gabbitt_youtube_channel_img.jpg' | absolute_url }}" alt="Grant Abbitt YouTube channel">
+  <figcaption><em>Grant Abbitt</em> YouTube channel</figcaption>
 </figure> 
 
-[_Blender Guru_](https://www.youtube.com/@blenderguru) specializes in making 3D content using Blender, a popular, free, and open-source tool widely used in the video game industry.
+[Grant Abbitt](https://www.youtube.com/@grabbitt) specializes in making 3D content using [Blender](https://www.blender.org/), a popular, free, and open-source tool widely used in the video game industry.
 
-This channel is responsible for the well-known donut tutorial on YouTube, which you may have heard about.
+This channel covers everything from creating low-poly characters to adding textures to models for a polished, realistic look.
 
-If you're interested in creating 3D environments or characters, knowing how to use a 3D tool like Blender is crucial. Blender Guru is a YouTube channel that can help.
+Grant Abbitt differs from other Blender channels by discussing 3D modeling and texturing as they pertain to game development
+rather than teaching general modeling for hobbyists and enthusiasts.
+
+If you're interested in creating 3D environments or characters, knowing how to use a 3D tool like Blender is crucial. Grant Abbitt's channel can help.
 
 ### Brandon James Greer
 
@@ -236,6 +239,10 @@ They also [publish assets on the Unity Asset Store](https://af.unity.com/ot/eO1A
         <iframe src="https://assetstore.unity.com/linkmaker/embed/package/154245/widget?aid=1100l5shyf" style="width:202px; height:260px; border:0px;"></iframe>
     </div>
 </div>
+
+### Honorable Mentions
+
+[_David Stenfors_](https://www.youtube.com/@DavidStenfors) has a [playlist](https://www.youtube.com/playlist?list=PLn8ROcXT8fZgjdv4w6FczF8ziXkavUxdu) that teaches you how to rig and animate first-person hands in Blender, for those interested in first-person shooters.
 
 ## Video Game Artificial Intelligence (AI)
 
